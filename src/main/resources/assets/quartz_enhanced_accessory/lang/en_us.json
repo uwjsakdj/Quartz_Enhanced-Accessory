@@ -1,0 +1,8 @@
+{
+  "item.quartz_enhanced_accessory.resonance_pendant": "Resonance Pendant",
+
+  "itemGroup.quartz_enhanced_accessory": "Quartz Enhanced Accessory",
+
+  "tooltip.quartz_enhanced_accessory.resonance_pendant.desc": "Slowly restores health even when natural regeneration is inactive"
+
+}

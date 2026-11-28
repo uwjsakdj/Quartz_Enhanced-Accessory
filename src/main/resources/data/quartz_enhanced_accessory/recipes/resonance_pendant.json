@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "S S",
+    " Q "
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "Q": {
+      "item": "quartz_enhanced:resonance_stone"
+    }
+  },
+  "result": {
+    "item": "quartz_enhanced_accessory:resonance_pendant"
+  }
+}
